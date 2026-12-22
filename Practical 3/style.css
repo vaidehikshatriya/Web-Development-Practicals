@@ -1,0 +1,45 @@
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    padding: 8px;
+}
+
+nav a:hover {
+    background-color: orange;
+    color: black;
+}
+
+section {
+    padding: 25px;
+    text-align: center;
+}
+
+.course {
+    display: inline-block;
+    background-color: lightblue;
+    border: 2px solid navy;
+    padding: 20px;
+    margin: 10px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.course:hover {
+    background-color: skyblue;
+}
